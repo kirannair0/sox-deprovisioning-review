@@ -21,6 +21,8 @@ within **1 business day** of the termination date.
 
 📊 **Full workbook:** [Coastline_Review_Kiran.xlsx](Coastline_Review_Kiran.xlsx)
 
+**Business-days-late formula (NETWORKDAYS)**
+
 ![Formula](03-formula.png)
 
 ## Results
@@ -33,9 +35,20 @@ both Critical findings, were in the Payments Platform — the system that can mo
 | High | 3 | Loan account still active; orphaned test account with payment-approval rights; Payments access removed 8 business days late |
 | Medium | 1 | Loan account removed 4 business days late |
 
+**Payments Platform — all tested accounts**
+
 ![Payments exceptions](02-payments-exceptions.png)
+
+**Loan Servicing System — all tested accounts**
+
 ![Loan exceptions](01-loanapp-exceptions.png)
+
+**Summary — findings by severity and application**
+
 ![Summary](04-pivot-summary.png)
+
+**Findings log — owner, due date and remediation**
+
 ![Findings log](05-findings-log.png)
 
 ## Recommendations
