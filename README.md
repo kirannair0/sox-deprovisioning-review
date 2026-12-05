@@ -35,6 +35,11 @@ both Critical findings, were in the Payments Platform — the system that can mo
 | High | 3 | Loan account still active; orphaned test account with payment-approval rights; Payments access removed 8 business days late |
 | Medium | 1 | Loan account removed 4 business days late |
 
+
+**Summary — findings by severity and application**
+
+<img src="04-pivot-summary.png" alt="Summary" width="550">
+
 **Payments Platform — all tested accounts**
 
 ![Payments exceptions](02-payments-exceptions.png)
@@ -43,9 +48,6 @@ both Critical findings, were in the Payments Platform — the system that can mo
 
 ![Loan exceptions](01-loanapp-exceptions.png)
 
-**Summary — findings by severity and application**
-
-![Summary](04-pivot-summary.png)
 
 **Findings log — owner, due date and remediation**
 
